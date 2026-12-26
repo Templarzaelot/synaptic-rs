@@ -1,0 +1,11 @@
+[package]
+name = "synaptic-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Application facade over PackageBackend"
+publish = false
+
+[dependencies]
+synaptic-backend-api = { workspace = true }
+synaptic-core = { workspace = true }

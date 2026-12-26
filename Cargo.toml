@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/synaptic-core",
+    "crates/synaptic-backend-api",
+    "crates/synaptic-backend-apt",
+    "crates/synaptic-app",
+    "src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+rust-apt = "0.12"
+synaptic-core = { path = "crates/synaptic-core" }
+synaptic-backend-api = { path = "crates/synaptic-backend-api" }
+synaptic-backend-apt = { path = "crates/synaptic-backend-apt" }
+synaptic-app = { path = "crates/synaptic-app" }

@@ -1,0 +1,10 @@
+[package]
+name = "synaptic-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Domain types for the Synaptic package manager"
+publish = false
+
+[dependencies]
+serde = { workspace = true }
