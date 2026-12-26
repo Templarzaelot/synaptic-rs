@@ -1,0 +1,12 @@
+[package]
+name = "synaptic-backend-apt"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "APT PackageBackend using rust-apt"
+publish = false
+
+[dependencies]
+rust-apt = { workspace = true }
+synaptic-backend-api = { workspace = true }
+synaptic-core = { workspace = true }

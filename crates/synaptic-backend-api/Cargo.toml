@@ -1,0 +1,10 @@
+[package]
+name = "synaptic-backend-api"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Abstract package-backend contract"
+publish = false
+
+[dependencies]
+synaptic-core = { workspace = true }

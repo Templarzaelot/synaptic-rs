@@ -1,0 +1,22 @@
+[package]
+name = "synaptic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Tauri shell for Synaptic"
+publish = false
+
+[lib]
+name = "synaptic_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+serde = { workspace = true }
+serde_json = "1"
+synaptic-app = { workspace = true }
+synaptic-backend-apt = { workspace = true }
+synaptic-core = { workspace = true }
+tauri = { version = "2", features = [] }
